@@ -78,16 +78,35 @@ gitGraph BT:
    commit id: "3.4.0-0.8"
    commit id: "3.4.0-0.9"
    commit id: "3.4.0-0.10"
-
-
-
-
    checkout nethack
    commit id: "3.4.1"
+   checkout jnethack
+   merge nethack
+   commit id: "3.4.1-0.1"
+   commit id: "3.4.1-0.2"
+   commit id: "3.4.1-0.3"
+   commit id: "3.4.1-0.4"
+   checkout nethack
    commit id: "3.4.2"
+   checkout jnethack
+   merge nethack
+   commit id: "3.4.2-0.1"
+   commit id: "3.4.2-0.2"
+   checkout nethack
    commit id: "3.4.3"
-
-
+   checkout jnethack
+   merge nethack
+   commit id: "3.4.3-0.1"
+   commit id: "3.4.3-0.2"
+   commit id: "3.4.3-0.3"
+   commit id: "3.4.3-0.4"
+   commit id: "3.4.3-0.5"
+   commit id: "3.4.3-0.6"
+   commit id: "3.4.3-0.7"
+   commit id: "3.4.3-0.8"
+   commit id: "3.4.3-0.9"
+   commit id: "3.4.3-0.10"
+   commit id: "3.4.3-0.11"
 
 ```
 
