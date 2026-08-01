@@ -8,8 +8,12 @@ JNetHack 1.1.5 (NetHack 3.2.3) と JNetHack 3.4.3 である。
 
 
 ```mermaid
+---
+config:
+  gitGraph:
+    mainBranchName: 'nethack'
+---
 gitGraph BT:
-   branch nethack
    commit id: "3.1.3"
    branch jnethack
    commit id: "0.1.8"
@@ -59,18 +63,12 @@ gitGraph BT:
    merge nethack
    commit id: "1.2.0α"
    commit id: "1.2.0β"
-
-
-
    checkout nethack
    commit id: "3.3.1"
    commit id: "3.4.0"
    commit id: "3.4.1"
    commit id: "3.4.2"
    commit id: "3.4.3"
-
-
-
 ```
 
 
