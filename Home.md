@@ -6,6 +6,66 @@ JNetHack 1.1.5 (NetHack 3.2.3) と JNetHack 3.4.3 である。
 
 
 
+
+```mermaid
+gitGraph:
+   branch nethack
+   commit id: "3.1.3"
+   branch jnethack
+   commit id: "0.1.8"
+   commit id: "0.1.9"
+   commit id: "0.2.0"
+   commit id: "0.2.1"
+   commit id: "0.2.2"
+   commit id: "0.2.3"
+   commit id: "0.2.4"
+   commit id: "0.3.0"
+   commit id: "0.3.1"
+   commit id: "1.0.0"
+   commit id: "1.0.1"
+   commit id: "1.0.2"
+   commit id: "1.0.3"
+   checkout nethack
+   commit id: "3.2.0"
+   commit id: "3.2.1"
+   checkout jnethack
+   merge nethack
+   commit id: "1.0.4"
+   commit id: "1.0.5"
+   commit id: "1.0.5.2"
+   commit id: "1.0.5.4"
+   commit id: "1.0.5.4.1"
+   checkout nethack
+   commit id: "3.2.2"
+   checkout jnethack
+   merge nethack
+   commit id: "1.0.6"
+   commit id: "1.0.6.1"
+   commit id: "1.0.6.3"
+   commit id: "1.0.7"
+   commit id: "1.1.0"
+   commit id: "1.1.1"
+   commit id: "1.1.2"
+   commit id: "1.1.3"
+   checkout nethack
+   commit id: "3.2.3"
+   checkout jnethack
+   merge nethack
+   commit id: "1.1.4"
+   commit id: "1.1.5"
+   checkout nethack
+   commit id: "3.3.0"
+   commit id: "3.3.1"
+   commit id: "3.4.0"
+   commit id: "3.4.1"
+   commit id: "3.4.2"
+   commit id: "3.4.3"
+
+```
+
+
+
+
 [jnethack-1.0.3.gz](https://github.com/user-attachments/files/30466002/jnethack-1.0.3.gz)
 
 [jnethack-1.0.5.4.1.gz](https://github.com/user-attachments/files/30466038/jnethack-1.0.5.4.1.gz)
