@@ -66,9 +66,29 @@ gitGraph BT:
    checkout nethack
    commit id: "3.3.1"
    commit id: "3.4.0"
+   checkout jnethack
+   merge nethack
+   commit id: "3.4.0-0.1"
+   commit id: "3.4.0-0.2"
+   commit id: "3.4.0-0.3"
+   commit id: "3.4.0-0.4"
+   commit id: "3.4.0-0.5"
+   commit id: "3.4.0-0.6"
+   commit id: "3.4.0-0.7"
+   commit id: "3.4.0-0.8"
+   commit id: "3.4.0-0.9"
+   commit id: "3.4.0-0.10"
+
+
+
+
+   checkout nethack
    commit id: "3.4.1"
    commit id: "3.4.2"
    commit id: "3.4.3"
+
+
+
 ```
 
 
