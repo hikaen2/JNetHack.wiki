@@ -55,11 +55,21 @@ gitGraph:
    commit id: "1.1.5"
    checkout nethack
    commit id: "3.3.0"
+   checkout jnethack
+   merge nethack
+   commit id: "1.2.0α"
+   commit id: "1.2.0β"
+
+
+
+   checkout nethack
    commit id: "3.3.1"
    commit id: "3.4.0"
    commit id: "3.4.1"
    commit id: "3.4.2"
    commit id: "3.4.3"
+
+
 
 ```
 
