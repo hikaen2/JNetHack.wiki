@@ -1,5 +1,11 @@
 Welcome to the JNetHack wiki!
 
+
+JNetHackには2つの記念的バージョンがある。
+JNetHack 1.1.5 (NetHack 3.2.3) と JNetHack 3.4.3 である。
+
+
+
 [jnethack-1.0.3.gz](https://github.com/user-attachments/files/30466002/jnethack-1.0.3.gz)
 
 [jnethack-1.0.5.4.1.gz](https://github.com/user-attachments/files/30466038/jnethack-1.0.5.4.1.gz)
