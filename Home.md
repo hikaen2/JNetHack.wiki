@@ -1,8 +1,18 @@
-Welcome to the JNetHack wiki!
+JNetHack小史
+
+NetHackの日本語化は1993年に沼田一成氏によって開始された。
+対象となったバージョンはNetHack 3.1系列の最終バージョンである3.1.3であった。
+1995年にはNetHack 3.1.3に対する日本語化の最終バージョンであるJNetHack 1.0.3がリリースされた。
+
+その後、1996年にNetHack 3.2.0がリリースされると沼田氏はその日本語化を行った。
+その最終のバージョンは、NetHack 3.2系列の最終バージョンであるところのNetHack 3.2.3を日本語化したJNetHack 1.1.5である。
 
 
-JNetHackには2つの記念的バージョンがある。
-JNetHack 1.1.5 (NetHack 3.2.3) と JNetHack 3.4.3 である。
+
+
+
+
+
 
 ```mermaid
 ---
