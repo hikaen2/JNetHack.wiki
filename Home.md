@@ -151,3 +151,10 @@ https://ftp.jaist.ac.jp/pub/osdn.net/jnethack/58545/
 
 [issei.pdf](https://github.com/user-attachments/files/30530906/issei.pdf)
 
+
+
+
+## スポイラー
+
+https://web.archive.org/web/19990831184801/http://www.ke.ics.saitama-u.ac.jp/matsuda/nethack/jspoiler/
+
