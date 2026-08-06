@@ -157,4 +157,4 @@ https://ftp.jaist.ac.jp/pub/osdn.net/jnethack/58545/
 ## スポイラー
 
 https://web.archive.org/web/19990831184801/http://www.ke.ics.saitama-u.ac.jp/matsuda/nethack/jspoiler/
-
+http://games.roguelife.org/spoil/NetHack/
