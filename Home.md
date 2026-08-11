@@ -158,3 +158,6 @@ https://ftp.jaist.ac.jp/pub/osdn.net/jnethack/58545/
 
 https://web.archive.org/web/19990831184801/http://www.ke.ics.saitama-u.ac.jp/matsuda/nethack/jspoiler/
 http://games.roguelife.org/spoil/NetHack/
+
+https://web.archive.org/web/20080701211456/http://www.hackaholic.net/pukiwiki/index.php?hackaholic%2F%A5%C8%A5%C3%A5%D7%A5%DA%A1%BC%A5%B8
+
