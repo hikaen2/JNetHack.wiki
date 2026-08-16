@@ -161,3 +161,4 @@ http://games.roguelife.org/spoil/NetHack/
 
 https://web.archive.org/web/20080701211456/http://www.hackaholic.net/pukiwiki/index.php?hackaholic%2F%A5%C8%A5%C3%A5%D7%A5%DA%A1%BC%A5%B8
 
+http://games.roguelife.org/spoil/NetHack/
